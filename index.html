@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173f38">
-  <meta name="description" content="卒論の研究相談、論文の批判的読解、日本語の練習。ワニゼミファミリーから相談相手を選び、いつものChatGPTで始められます。">
+  <meta name="description" content="卒論の研究相談、日本語文献の探索、論文の批判的読解、日本語の練習。ワニゼミファミリーから相談相手を選び、いつものChatGPTで始められます。">
   <title>ワニゼミファミリーの相談室</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261220r">
 </head>
 <body>
   <a class="skip" href="#main">本文へ</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="wordmark" href="#main"><span aria-hidden="true">🐊</span> ワニゼミファミリー</a>
-      <nav aria-label="ページ内メニュー"><a href="#research">論文の相談</a><a href="#study">学習・仕事</a><a href="#how">使い方</a></nav>
+      <nav aria-label="ページ内メニュー"><a href="#research">論文の相談</a><a href="#yukida-ruma">文献探索</a><a href="#study">学習・仕事</a><a href="#how">使い方</a></nav>
     </div>
   </header>
   <main id="main" class="wrap">
@@ -38,7 +38,7 @@
       <div class="section-heading"><h2 id="research-heading">卒論・論文の相談</h2><p>研究を組み立てる、批判的に読む、自分の言葉で書く。</p></div>
       <div class="cards">
         <article class="card"><p class="task">研究を組み立てる</p><h3>ワニ先生</h3>
-          <p>卒論・修論・博論のテーマ選びから、問いの立て方、資料の集め方、分析の進め方まで、一緒に考えます。</p>
+          <p>卒論・修論・博論のテーマ選びから、問いの立て方、資料の集め方、分析の進め方まで、一緒に考えます。先行研究探しは <a href="#yukida-ruma">司書のルマ</a> と連携します。</p>
           <p><strong>新機能：AI支援型オートエスノグラフィー</strong>。最新のガイドで <code>/mode a</code> と送ると、自分の経験からテーマ探索・インタビュー・分析を始められます。利用は任意です。研究倫理と個人情報に注意してください。</p>
           <blockquote>「教科書と自然会話の依頼表現を比べたい。何を1件と数えたらいい？」</blockquote>
           <div class="formats"><a class="download" href="downloads/wani-seminar.txt" download aria-label="ワニ先生のチャット用TXTを保存">チャット用 <span>TXT ↓</span></a><a class="plugin-download" href="downloads/wani-seminar.zip" download aria-label="ワニ先生のプラグインZIPを保存">プラグイン <span>ZIP ↓</span></a></div>
@@ -57,9 +57,9 @@
       </div>
       <article class="card phd" id="nenchaku-phd" aria-labelledby="phd-heading">
         <div>
-          <p class="task">原文に戻って批判も検証する　／　博士版 v1.0.0</p>
+          <p class="task">原文に戻って批判も検証する　／　博士版 v1.1.0</p>
           <h3 id="phd-heading">粘着君, Ph.D.</h3>
-          <p>論文の主張を引用元や表の数値と照合します。査読者や粘着君自身が、著者の言っていないことまで読み込んでいないかも確かめます。通常版と別に使えます。</p>
+          <p>論文の主張を引用元や表の数値と照合します。査読者や粘着君自身が、著者の言っていないことまで読み込んでいないかも確かめます。通常版と別に使えます。引用元を探すときは <a href="#yukida-ruma">司書のルマ</a> に頼めます。</p>
           <blockquote>「『有効だ』と書くと、どんな条件でも効くと主張したことになる？」</blockquote>
           <a href="downloads/nenchaku-phd-demo.html" download>検証レポートの見本を保存（架空の草稿・HTML）</a>
         </div>
@@ -67,6 +67,22 @@
           <a class="download" href="downloads/nenchaku-phd.txt" download aria-label="粘着君, Ph.D.のチャット用TXTを保存">チャット用 <span>TXT ↓</span></a>
           <a class="plugin-download" href="downloads/nenchaku-phd.zip" download aria-label="粘着君, Ph.D.のプラグインZIPを保存">プラグイン <span>ZIP ↓</span></a>
           <small>ZIPには検算とHTML出力用のプログラムが付属します。実行には対応する環境が必要です。</small>
+        </div>
+      </article>
+      <article class="card librarian" id="yukida-ruma" aria-labelledby="ruma-heading">
+        <img src="assets/ruma.png" width="1254" height="1254" alt="青緑のベレー帽をかぶった、サツマイモの鼻の雪だるま司書" loading="lazy">
+        <div class="ruma-copy">
+          <p class="task">図書館司書　／　文献探索</p>
+          <h3 id="ruma-heading">雪田ルマ</h3>
+          <p>一本の論文を起点に、参考文献と、その論文を引用した後続研究を芋づる式にたどります。本の一章や大学紀要、自分でスキャンした抜刷も手がかりにできます。</p>
+          <blockquote>「/ruma この論文を引用した研究を探して。著者と違う分析をしているのはどれ？」</blockquote>
+          <p>ワニ先生と粘着君, Ph.D. の最新版でも <code>/ruma</code> と頼めます。追加の登録は不要です。</p>
+        </div>
+        <div class="formats">
+          <a class="download" href="downloads/yukida-ruma.txt" download aria-label="雪田ルマのチャット用TXTを保存">チャット用 <span>TXT ↓</span></a>
+          <a class="plugin-download" href="downloads/yukida-ruma.zip" download aria-label="雪田ルマのプラグインZIPを保存">プラグイン <span>ZIP ↓</span></a>
+          <a class="ruma-link" href="https://github.com/yamaizumiminoru/citation-snowball/blob/main/examples/ja.md">「相対補充」の探索例を見る</a>
+          <a class="ruma-link" href="https://github.com/yamaizumiminoru/citation-snowball#readme">端末だけで使う方法・ソース</a>
         </div>
       </article>
     </section>
@@ -94,6 +110,7 @@
 
     <section class="notes" aria-labelledby="notes-heading">
       <h2 id="notes-heading">使うときのヒント</h2>
+      <details><summary>自分でスキャンした文献を追加するには？</summary><p>共有できるPDFや写真を添えて「<code>/ruma 追加</code> この章を本棚に入れて」と伝えます。返ってきた書誌JSONは手元に保存し、次のチャットに添付すれば再利用できます。本文を確認する際は該当ページも必要です。チャットに添付した資料はサービスに送信されます。端末から出せない資料には<a href="https://github.com/yamaizumiminoru/citation-snowball#readme">ローカル版</a>を使ってください。</p></details>
       <details><summary>無料プランでも使えますか？</summary><p>TXTはファイルを添付できるChatGPTアカウントで使えます。無料プランで添付上限に達したら、上限がリセットされてから試してください。モデルの選択欄があれば、その時点で自分が使える最新世代を選んでください。</p></details>
       <div id="plugin-how" class="plugin-instructions"><h3>プラグイン版を使うには？</h3><p>アップロード権限のある方は、担当のZIPを保存し、Web版ChatGPTの「プラグインをアップロード」で読み込んでください。登録後は新しい会話でそのプラグインを選べます。アップロードの項目が見当たらない方は、同じ担当のTXTで始められます。<a href="https://help.openai.com/ja-jp/articles/20001256-plugins-in-chatgpt">OpenAIの操作案内</a></p></div>
       <details><summary>論文や自分の草稿はどう渡しますか？</summary><p>ガイドと一緒に、読んでほしい本文を添付するか、相談したい箇所をチャットに貼り付けてください。「この根拠で十分？」「第2段落を見て」のように読む観点を添えられます。</p></details>
