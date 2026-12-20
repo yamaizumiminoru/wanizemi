@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>粘着君, Ph.D.  ｜  検証記録</title>
+<style>
+:root{--ink:#182e46;--paper:#fcfbf7;--line:#c4ced4;--blue:#19476d;--muted:#4b6072;--pop:#92520e}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,sans-serif;margin:0 auto;max-width:1050px;padding:2rem clamp(1rem,4vw,3.5rem);overflow-wrap:anywhere}
+header{border-top:5px solid var(--ink);padding:1.2em 0}small{font-size:.9rem;color:var(--muted)}
+header b{letter-spacing:.04em;color:var(--blue)} h1{font:700 clamp(1.6rem,4vw,2.5rem)/1.35 serif;margin:.6em 0}
+header p,dl{margin:0}nav{display:flex;flex-wrap:wrap;align-items:end;gap:.65em;background:#e9eff3;padding:1em;border-radius:8px}
+label{display:grid;gap:3px;color:var(--muted);font-size:.88rem}label:first-child{flex:1 1 14em}
+input,select,button{border:1px solid #9aafc0;border-radius:5px;background:white;color:var(--ink);padding:.5em .65em;font:inherit;min-width:0;height:2.7rem}
+button{cursor:pointer;font-size:.88rem}button:hover{background:var(--ink);color:white}
+aside{color:var(--muted);font-size:.9rem;margin:1rem 0}section{border-top:1px solid var(--line);padding:1em 0}
+summary{cursor:pointer;color:var(--blue);font-weight:650}summary span{font-weight:750;font-size:.92em;color:var(--pop);margin-right:.8rem}
+details[open] summary{margin-bottom:.9rem}blockquote{border-left:4px solid #daad52;padding:.4em 1em;margin:.3em 0 .9em;background:#f8f2e3;white-space:pre-wrap}
+dl{display:grid;grid-template-columns:7em minmax(0,1fr);gap:.5em 1em}dt{color:var(--muted);font-weight:600;font-size:.93rem}dd{margin:0;white-space:pre-wrap}
+footer{margin-top:1.5em;padding:1em 0;border-top:2px solid var(--ink)}output{font-weight:700}
+@media(max-width:580px){dl{display:block}dt{margin-top:.6em}summary span{display:block}}
+@media print{nav,button{display:none}section{break-inside:avoid}body{font-size:10pt;padding:0;background:white}}
+</style></head><body><header><b>粘着君, Ph.D.　 /　検証記録</b><h1>「驚いたときに使う」から、何が言えるか</h1><p>動作例　／　架空の草稿から3節を抜粋。数値・用例・旧コメントはすべて説明用の作例です。</p></header><nav aria-label="表示設定"><label>本文・IDを検索<input type="search" placeholder="例　C01、例(2)、分母"></label><label>判定<select><option value="">すべて</option><option value="支持">支持　1</option><option value="不一致">不一致　1</option><option value="根拠不足">根拠不足　1</option><option value="解釈保留">解釈保留　1</option><option value="未確認">未確認　1</option></select></label><button id="reset">解除</button><button id="expand">すべて開く</button><button id="fold">すべて閉じる</button></nav><aside><output aria-live="polite">5 件</output>　◎ 致命的　○ 要再検討　△ 補足　— 評価なし<br>機械照合は引用文字列と記載値の検算に限ります。判定の理由は各項目で確認できます。</aside><section id="C01" data-kind="不一致"><details open><summary><span>C01　○ 不一致</span>全50例の80％が「驚きあり」と判定された。</summary><small>§1　結果・表1　／　明示</small><blockquote>「ちょっと待って」全50例のうち、驚きありと判定したのは80％だった。</blockquote><dl><dt>根拠</dt><dd>表1には「驚きあり32、驚きなし8、場面不明10」とある。</dd><dt>別の読み</dt><dd>注1は判定できた40例だけに言及し、80％という値と整合する。</dd><dt>判断の理由</dt><dd>全50例のうち、驚きありと確認できたのは64％。不明10例のうち8例が実は驚き場面なら80％になるが、表からは確定できない。</dd><dt>確かめ方</dt><dd>本文の分母を「判定できた40例」に合わせる。50例すべての割合が必要なら不明例を再判定する。</dd><dt>機械照合</dt><dd>引用一致　／　全例中の確認分　32/50 → 64%（報告 80%、四捨五入で差あり）</dd></dl></details></section><section id="C02" data-kind="支持"><details open><summary><span>C02　— 支持</span>判定できた例に限れば80％。</summary><small>§1　注1　／　明示</small><blockquote>場面を判定できた40例に限ると、驚き場面は80％だった。</blockquote><dl><dt>根拠</dt><dd>表1で場面を判定できたのは32＋8＝40例。</dd><dt>判断の理由</dt><dd>この範囲では分母と分子が揃う。注1の数字はそのままでよい。</dd><dt>確かめ方</dt><dd>C01の本文と注1で対象の書き方を揃える。</dd><dt>機械照合</dt><dd>引用一致　／　判定可能例　32/40 → 80%（報告 80%、四捨五入で一致）</dd></dl></details></section><section id="C03" data-kind="根拠不足"><details open><summary><span>C03　○ 根拠不足</span>驚きが語彙的意味に含まれる用法がある。</summary><small>§2　考察　／　明示</small><blockquote>この偏りから、「ちょっと待って」には驚きが語彙的意味として符号化された用法があると結論する。</blockquote><dl><dt>根拠</dt><dd>表1は発話が現れた場面の分類。§2では場面との共起を語彙的意味の根拠にしている。</dd><dt>別の読み</dt><dd>驚くと進行を中断したくなるため、その場面で特に使われやすいという説明でも、同じ分布になりうる。</dd><dt>判断の理由</dt><dd>二つの分析はこの分布をともに許す。「驚きなし」の8例も、特定の用法が存在するという主張を直接は反証しない。</dd><dt>確かめ方</dt><dd>驚きはあるが中断の必要がない場合と、驚きはないが中断を求める場合を比べる。二つの分析で予測が異なる条件を先に明示する。</dd><dt>機械照合</dt><dd>引用一致</dd></dl></details></section><section id="C04" data-kind="解釈保留"><details open><summary><span>C04　— 解釈保留</span>「あらゆる水準・技能で有効」とまで言っているか。</summary><small>§3　練習への応用　／　文脈上の推測</small><blockquote>この練習法は有効だ。</blockquote><dl><dt>根拠</dt><dd>直後に「とくに初級者の聞き取りで効果が大きかった」と続く。</dd><dt>別の読み</dt><dd>限定のない一般的な評価でも、例外を許す読みは可能。</dd><dt>判断の理由</dt><dd>「有効だ」から全称を引き出すのは早い。上級者の作文に効かなかったとしても、それだけでこの文は反証できない。</dd><dt>確かめ方</dt><dd>どの課題・集団に対する練習かを前の節で確認する。</dd><dt>再審</dt><dd>撤回</dd><dt>補足</dt><dd>旧コメント「一条件でも効かなければ反証」は、僕が「すべて」を足してしまった。</dd><dt>機械照合</dt><dd>引用一致</dd></dl></details></section><section id="C05" data-kind="未確認"><details open><summary><span>C05　— 未確認</span>「とくに大きい」の比較対象が分かるか。</summary><small>§3　練習への応用　／　明示</small><blockquote>とくに初級者の聞き取りで効果が大きかった。</blockquote><dl><dt>根拠</dt><dd>提示された抜粋には、他の水準や技能との比較値がない。</dd><dt>判断の理由</dt><dd>「効果がある」と「別の条件より効果が大きい」では必要な根拠が異なる。比較を示す節は未閲覧。</dd><dt>確かめ方</dt><dd>課題か学習者の水準か、どの比較なのかを確かめ、同じ指標の値を見る。</dd><dt>機械照合</dt><dd>引用一致</dd></dl></details></section><footer><b>Self-check</b>　場面の分類は所与として計算した。実際の発話、韻律、分類の再現性は確認していない。C04は草稿の修正ではなく、読み手の訂正。</footer><script>
+const d=document, q=d.querySelector('input'), f=d.querySelector('select'), o=d.querySelector('output');
+const rows=Array.from(d.querySelectorAll('section'));
+function update(){
+  let n=0;
+  for(const row of rows){
+    row.hidden=!!((f.value && row.dataset.kind!==f.value) ||
+      !row.textContent.toLocaleLowerCase().includes(q.value.trim().toLocaleLowerCase()));
+    if(!row.hidden) n++;
+  }
+  o.textContent=n+' / '+rows.length+' 件';
+}
+q.addEventListener('input',update);f.addEventListener('change',update);
+d.getElementById('reset').onclick=()=>{q.value='';f.value='';update()};
+d.getElementById('expand').onclick=()=>rows.forEach(r=>r.firstElementChild.open=true);
+d.getElementById('fold').onclick=()=>rows.forEach(r=>r.firstElementChild.open=false);
+update();
+</script></body></html>

@@ -55,6 +55,13 @@ main > section { margin-bottom: clamp(2.8rem, 5.5vw, 4.8rem); scroll-margin-top:
 .plugin-download span { font: 700 .8rem system-ui, sans-serif; }
 .secondary .download { background: #e7eee2; color: var(--green); }
 .secondary .download:hover { background: #d5e3cf; }
+.phd { margin-top: 1rem; scroll-margin-top: 1rem; border-left: 4px solid var(--accent); gap: 1rem 2rem; }
+.phd blockquote { padding: .65rem 0; }
+.phd .formats { align-self: center; }
+.phd small { line-height: 1.6; color: #485c50; }
+@media (min-width: 54.01rem) {
+  .phd { display: grid; grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr); }
+}
 .notes { padding-top: 1rem; max-width: 51rem; border-top: 2px solid var(--green); }
 .notes h2 { margin: 0 0 .6rem; }
 details { border-bottom: 1px solid var(--line); }
